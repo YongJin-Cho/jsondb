@@ -1,0 +1,46 @@
+# Build outputs
+/bin/
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+__debug_bin
+
+# Go coverage & profiles
+*.cover
+*.coverprofile
+coverage.out
+profile.out
+cpu.prof
+mem.prof
+
+# Vendor (only if using `go mod vendor`)
+/vendor/
+
+# Local server data & secrets (default `-root ./data`, env files)
+/data/
+*.env
+.env.*
+!.env.example
+
+# Logs & temp
+*.log
+tmp/
+temp/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors / IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# Optional: uncomment if you keep editor settings local-only
+# .vscode/
